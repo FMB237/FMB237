@@ -36,16 +36,8 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-121212?style=for-the-badge&logo=langchain&logoColor=white)
 
-**Environment:** Linux Mint 22.3 XFCE | Node.js v24.18.1 via nvm
+**Environment:** Linux Mint 22.3 XFCE 
 
----
-
-### ⚡ GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=FMB237&show_icons=true&count_private=false&theme=tokyonight" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FMB237&layout=compact&theme=tokyonight" />
-</p>
 ---
 
 ### 🧠 Currently Learning  
